@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"><channel>
+<title>Docker Docs - Security Announcements</title><link>https://docs.docker.com/security/security-announcements/</link><description>Fixture de test (données de démonstration)</description>
+<item>
+<title>Docker Desktop 4.62.0 security update: CVE-2026-2664</title><link>https://docs.docker.com/security/security-announcements/#docker-desktop-4620-security-update-cve-2026-2664</link><guid>https://docs.docker.com/security/security-announcements/#docker-desktop-4620-security-update-cve-2026-2664</guid>
+<description>A vulnerability in Docker Desktop was fixed in the 4.62.0 release. Update Docker Desktop.</description>
+</item>
+<item>
+<title>Docker Desktop 4.44.3 security update: CVE-2025-9074</title><link>https://docs.docker.com/security/security-announcements/#docker-desktop-4443-security-update-cve-2025-9074</link><guid>https://docs.docker.com/security/security-announcements/#docker-desktop-4443-security-update-cve-2025-9074</guid>
+<description>A critical vulnerability in Docker Desktop was fixed in the 4.44.3 release. A malicious container could access the Docker Engine API.</description>
+</item>
+<item>
+<title>Docker Desktop 4.43.0 security update: CVE-2025-6587</title><link>https://docs.docker.com/security/security-announcements/#docker-desktop-4430-security-update-cve-2025-6587</link><guid>https://docs.docker.com/security/security-announcements/#docker-desktop-4430-security-update-cve-2025-6587</guid>
+<description>A vulnerability in Docker Desktop was fixed in the 4.43.0 release: environment variables could leak into diagnostic logs.</description>
+</item>
+</channel></rss>

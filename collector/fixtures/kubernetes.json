@@ -1,0 +1,69 @@
+{
+ "version": "https://jsonfeed.org/version/1.1",
+ "title": "Kubernetes Vulnerability Announcements - CVE Feed (fixture)",
+ "items": [
+  {
+   "id": "CVE-2026-24514",
+   "summary": "ingress-nginx Admission Controller denial of service",
+   "url": "https://github.com/kubernetes/kubernetes/issues/136680",
+   "external_url": "https://www.cve.org/cverecord?id=CVE-2026-24514",
+   "date_published": "2026-11-20T18:00:00Z",
+   "content_text": "A security issue was discovered in ingress-nginx where the admission controller can be overloaded, causing a denial of service.",
+   "status": "fixed"
+  },
+  {
+   "id": "CVE-2026-24513",
+   "summary": "ingress-nginx auth-url protection bypass",
+   "url": "https://github.com/kubernetes/kubernetes/issues/136679",
+   "external_url": "https://www.cve.org/cverecord?id=CVE-2026-24513",
+   "date_published": "2026-11-20T18:00:00Z",
+   "content_text": "A security issue was discovered in ingress-nginx where the auth-url protection can be bypassed.",
+   "status": "fixed"
+  },
+  {
+   "id": "CVE-2026-24512",
+   "summary": "ingress-nginx rules.http.paths.path nginx configuration injection",
+   "url": "https://github.com/kubernetes/kubernetes/issues/136678",
+   "external_url": "https://www.cve.org/cverecord?id=CVE-2026-24512",
+   "date_published": "2026-11-20T18:00:00Z",
+   "content_text": "A security issue was discovered in ingress-nginx where the path field can be used to inject nginx configuration.",
+   "status": "fixed"
+  },
+  {
+   "id": "CVE-2026-3865",
+   "summary": "CSI Driver for SMB path traversal via subDir may delete unintended directories on the SMB server",
+   "url": "https://github.com/kubernetes/kubernetes/issues/138319",
+   "external_url": "https://www.cve.org/cverecord?id=CVE-2026-3865",
+   "date_published": "2026-10-08T18:00:00Z",
+   "content_text": "A path traversal issue in the CSI Driver for SMB may delete unintended directories.",
+   "status": "fixed"
+  },
+  {
+   "id": "CVE-2025-13281",
+   "summary": "Portworx Half-Blind SSRF in kube-controller-manager",
+   "url": "https://github.com/kubernetes/kubernetes/issues/135525",
+   "external_url": "https://www.cve.org/cverecord?id=CVE-2025-13281",
+   "date_published": "2026-08-27T18:00:00Z",
+   "content_text": "A half-blind SSRF issue affects kube-controller-manager when the in-tree Portworx driver is used.",
+   "status": "fixed"
+  },
+  {
+   "id": "CVE-2025-14269",
+   "summary": "Credential caching in Headlamp with Helm enabled",
+   "url": "https://github.com/kubernetes/kubernetes/issues/135798",
+   "external_url": "https://www.cve.org/cverecord?id=CVE-2025-14269",
+   "date_published": "2026-09-29T18:00:00Z",
+   "content_text": "Headlamp with Helm enabled may cache credentials, exposing tokens to other users.",
+   "status": "fixed"
+  },
+  {
+   "id": "CVE-2025-7445",
+   "summary": "secrets-store-sync-controller discloses service account tokens in logs",
+   "url": "https://github.com/kubernetes/kubernetes/issues/133897",
+   "external_url": "https://www.cve.org/cverecord?id=CVE-2025-7445",
+   "date_published": "2025-09-04T18:00:00Z",
+   "content_text": "A security issue was discovered in secrets-store-sync-controller where an actor with access to the controller logs could observe service account tokens. This issue has been rated MEDIUM CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:N/A:N (6.5).",
+   "status": "fixed"
+  }
+ ]
+}

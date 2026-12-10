@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"><channel>
+<title>Alertes et avis</title><link>https://www.cyber.gc.ca</link><description>Fixture de test (données de démonstration)</description>
+<item>
+<title>AL26-016 – Vulnérabilité touchant Citrix NetScaler – CVE-2026-8451</title><link>https://www.cyber.gc.ca/fr/alertes-avis#exemple-citrix</link><guid>https://www.cyber.gc.ca/fr/alertes-avis#exemple-citrix</guid>
+<description>Le Centre pour la cybersécurité est au courant d'une vulnérabilité touchant Citrix NetScaler.</description>
+<pubDate>Thu, 02 Jul 2026 09:30:00 +0000</pubDate>
+</item>
+<item>
+<title>Exemple : Pratiques exemplaires pour sécuriser les comptes de service infonuagiques</title><link>https://www.cyber.gc.ca/fr/alertes-avis#exemple-comptes-service</link><guid>https://www.cyber.gc.ca/fr/alertes-avis#exemple-comptes-service</guid>
+<description>Le Centre pour la cybersécurité publie des recommandations sur la gestion des comptes de service et des identités dans les environnements infonuagiques : moindre privilège, rotation des secrets, MFA.</description>
+<pubDate>Wed, 12 Aug 2026 09:30:00 +0000</pubDate>
+</item>
+<item>
+<title>Exemple : Vulnérabilité touchant Kubernetes – exploitation active</title><link>https://www.cyber.gc.ca/fr/alertes-avis#exemple-k8s</link><guid>https://www.cyber.gc.ca/fr/alertes-avis#exemple-k8s</guid>
+<description>Le Centre pour la cybersécurité a connaissance d'une exploitation active d'une vulnérabilité touchant le contrôleur ingress-nginx de Kubernetes (CVE-2026-24513).</description>
+<pubDate>Sat, 05 Dec 2026 09:30:00 +0000</pubDate>
+</item>
+</channel></rss>

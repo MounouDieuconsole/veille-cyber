@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"><channel>
+<title>RSS - Actualités CNIL</title><link>https://www.cnil.fr</link><description>Fixture de test (données de démonstration)</description>
+<item>
+<title>PANAME : un outil open source pour évaluer la confidentialité des modèles d'IA</title><link>https://www.cnil.fr/fr/paname</link><guid>https://www.cnil.fr/fr/paname</guid>
+<description>La CNIL, l'Inria, le PEReN et l'ANSSI présentent un outil open source pour mesurer les risques de fuite de données personnelles par les modèles d'IA.</description>
+<pubDate>Tue, 08 Dec 2026 09:30:00 +0000</pubDate>
+</item>
+<item>
+<title>Exemple : Sécurité des données dans le cloud : la CNIL publie ses recommandations</title><link>https://www.cnil.fr/fr/actualites#exemple-cloud</link><guid>https://www.cnil.fr/fr/actualites#exemple-cloud</guid>
+<description>Chiffrement, réversibilité, choix d'un hébergeur qualifié SecNumCloud : la CNIL détaille les bonnes pratiques pour les traitements de données personnelles dans le cloud.</description>
+<pubDate>Tue, 20 Oct 2026 09:30:00 +0000</pubDate>
+</item>
+<item>
+<title>Exemple : Violation de données chez un sous-traitant : les bons réflexes</title><link>https://www.cnil.fr/fr/actualites#exemple-violation</link><guid>https://www.cnil.fr/fr/actualites#exemple-violation</guid>
+<description>Que faire en cas de violation de données personnelles chez un sous-traitant ? Notification sous 72 heures, analyse du risque, information des personnes.</description>
+<pubDate>Thu, 03 Sep 2026 09:30:00 +0000</pubDate>
+</item>
+<item>
+<title>Exemple : Sanction pour défaut de sécurité des mots de passe</title><link>https://www.cnil.fr/fr/actualites#exemple-sanction</link><guid>https://www.cnil.fr/fr/actualites#exemple-sanction</guid>
+<description>La CNIL sanctionne une société pour avoir conservé des mots de passe en clair, en violation du RGPD (article 32).</description>
+<pubDate>Fri, 10 Jul 2026 09:30:00 +0000</pubDate>
+</item>
+<item>
+<title>Exemple : Hommage à un ancien membre du collège</title><link>https://www.cnil.fr/fr/actualites#exemple-hommage</link><guid>https://www.cnil.fr/fr/actualites#exemple-hommage</guid>
+<description>La CNIL rend hommage à un ancien membre de son collège.</description>
+<pubDate>Sat, 01 Aug 2026 09:30:00 +0000</pubDate>
+</item>
+<item>
+<title>Exemple : Authentification multifacteur : la CNIL recommande son usage pour les accès distants</title><link>https://www.cnil.fr/fr/actualites#exemple-mfa</link><guid>https://www.cnil.fr/fr/actualites#exemple-mfa</guid>
+<description>Pour les accès distants aux données personnelles, la CNIL recommande l'authentification multifacteur et la gestion du moindre privilège.</description>
+<pubDate>Thu, 12 Nov 2026 09:30:00 +0000</pubDate>
+</item>
+</channel></rss>

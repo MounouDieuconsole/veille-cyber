@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"><channel>
+<title>CERT-FR – Alertes</title><link>https://cert.cyber.gouv.fr</link><description>Fixture de test (données de démonstration)</description>
+<item>
+<title>Exemple : Vulnérabilité critique dans ingress-nginx (Kubernetes)</title><link>https://cert.cyber.gouv.fr/alerte/#exemple-ingress</link><guid>https://cert.cyber.gouv.fr/alerte/#exemple-ingress</guid>
+<description>Une vulnérabilité activement exploitée affecte le contrôleur ingress-nginx de Kubernetes (CVE-2026-24513). Elle permet de contourner la protection auth-url. Le CERT-FR recommande d'appliquer les correctifs sans délai.</description>
+<pubDate>Tue, 24 Nov 2026 09:30:00 +0000</pubDate>
+</item>
+<item>
+<title>Exemple : Multiples vulnérabilités dans Microsoft Exchange Server</title><link>https://cert.cyber.gouv.fr/alerte/#exemple-exchange</link><guid>https://cert.cyber.gouv.fr/alerte/#exemple-exchange</guid>
+<description>Des vulnérabilités affectent Microsoft Exchange Server. Elles permettent une exécution de code arbitraire à distance.</description>
+<pubDate>Fri, 02 Oct 2026 09:30:00 +0000</pubDate>
+</item>
+<item>
+<title>Exemple : Contournement de l'authentification multifacteur dans une solution SSO</title><link>https://cert.cyber.gouv.fr/alerte/#exemple-sso</link><guid>https://cert.cyber.gouv.fr/alerte/#exemple-sso</guid>
+<description>Une vulnérabilité critique permet de contourner la MFA d'une solution SSO basée sur SAML. Des comptes à privilèges peuvent être usurpés.</description>
+<pubDate>Tue, 15 Sep 2026 09:30:00 +0000</pubDate>
+</item>
+</channel></rss>

@@ -1,0 +1,11 @@
+# ---------------------------------------------------------------------------
+# Suivi manuel des fiches (le site est statique : c'est ici qu'on modifie le suivi).
+# Clé = identifiant de la fiche. Champs modifiables :
+#   statut   : À vérifier | À traiter | En cours | Traité | Non applicable
+#   priorite : P1 | P2 | P3
+#   analyse_risque / impact / action : texte libre (remplace le pré-remplissage)
+# Modifier ce fichier sur GitHub déclenche la republication du site.
+# ---------------------------------------------------------------------------
+# K8S-2026-004:
+#   statut: En cours
+#   action: "Correctif ingress-nginx appliqué sur le cluster de préproduction le 10/12."

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"><channel>
+<title>CERT-FR – Avis</title><link>https://cert.cyber.gouv.fr</link><description>Fixture de test (données de démonstration)</description>
+<item>
+<title>Exemple : Vulnérabilité dans Docker Desktop</title><link>https://cert.cyber.gouv.fr/avis/#exemple-docker-desktop</link><guid>https://cert.cyber.gouv.fr/avis/#exemple-docker-desktop</guid>
+<description>Une vulnérabilité dans Docker Desktop (CVE-2025-9074) permet à un conteneur d'accéder à l'API du moteur Docker. Mettre à jour Docker Desktop.</description>
+<pubDate>Fri, 21 Aug 2026 09:30:00 +0000</pubDate>
+</item>
+<item>
+<title>Exemple : Multiples vulnérabilités dans Keycloak</title><link>https://cert.cyber.gouv.fr/avis/#exemple-keycloak</link><guid>https://cert.cyber.gouv.fr/avis/#exemple-keycloak</guid>
+<description>De multiples vulnérabilités ont été découvertes dans Keycloak. Elles permettent un contournement de la politique de sécurité OIDC et une atteinte à la confidentialité des jetons.</description>
+<pubDate>Wed, 14 Oct 2026 09:30:00 +0000</pubDate>
+</item>
+<item>
+<title>Exemple : Vulnérabilité dans runc</title><link>https://cert.cyber.gouv.fr/avis/#exemple-runc</link><guid>https://cert.cyber.gouv.fr/avis/#exemple-runc</guid>
+<description>Une vulnérabilité dans runc permet une évasion de conteneur et une élévation de privilèges sur l'hôte. Docker et containerd sont concernés.</description>
+<pubDate>Fri, 06 Nov 2026 09:30:00 +0000</pubDate>
+</item>
+<item>
+<title>Exemple : Multiples vulnérabilités dans le noyau Linux d'Ubuntu</title><link>https://cert.cyber.gouv.fr/avis/#exemple-ubuntu</link><guid>https://cert.cyber.gouv.fr/avis/#exemple-ubuntu</guid>
+<description>De multiples vulnérabilités ont été découvertes dans le noyau Linux d'Ubuntu. Elles permettent un déni de service.</description>
+<pubDate>Wed, 18 Nov 2026 09:30:00 +0000</pubDate>
+</item>
+<item>
+<title>Exemple : Vulnérabilité dans Microsoft Entra ID</title><link>https://cert.cyber.gouv.fr/avis/#exemple-entra</link><guid>https://cert.cyber.gouv.fr/avis/#exemple-entra</guid>
+<description>Une vulnérabilité dans Microsoft Entra ID permet une élévation de privilèges via des comptes de service mal configurés.</description>
+<pubDate>Wed, 02 Dec 2026 09:30:00 +0000</pubDate>
+</item>
+<item>
+<title>Exemple : Multiples vulnérabilités dans les produits Mozilla</title><link>https://cert.cyber.gouv.fr/avis/#exemple-mozilla</link><guid>https://cert.cyber.gouv.fr/avis/#exemple-mozilla</guid>
+<description>De multiples vulnérabilités ont été découvertes dans Firefox et Thunderbird.</description>
+<pubDate>Thu, 03 Dec 2026 09:30:00 +0000</pubDate>
+</item>
+<item>
+<title>Exemple : Vulnérabilité dans Rancher</title><link>https://cert.cyber.gouv.fr/avis/#exemple-rancher</link><guid>https://cert.cyber.gouv.fr/avis/#exemple-rancher</guid>
+<description>Une vulnérabilité dans Rancher permet à un utilisateur authentifié d'obtenir des droits RBAC étendus sur les clusters Kubernetes gérés.</description>
+<pubDate>Wed, 22 Jul 2026 09:30:00 +0000</pubDate>
+</item>
+</channel></rss>

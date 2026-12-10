@@ -1,0 +1,115 @@
+# ---------------------------------------------------------------------------
+# Sources de veille officielles.
+# Ajouter une source = ajouter un bloc. Champs :
+#   id            identifiant court (utilisé dans les filtres du site)
+#   name          nom affiché
+#   org           organisme émetteur
+#   url           URL du flux (RSS/Atom ou JSON Feed)
+#   format        rss | jsonfeed
+#   fixture       fichier de test utilisé avec --offline
+#   country       pays (affiché)
+#   location      lieu d'émission (affiché dans la popup de la carte)
+#   lat / lon     coordonnées du marqueur (siège de l'organisme, à affiner)
+#   default_theme thème si aucun mot-clé ne correspond (null = aucun)
+#   require_match true = on ne garde que les entrées qui touchent un des 3 axes
+#   base_priority priorité minimale (alertes CERT-FR = P1)
+# Flux vérifiés le 2026-12-08.
+# ---------------------------------------------------------------------------
+sources:
+  - id: certfr-alertes
+    name: CERT-FR – Alertes
+    org: ANSSI / CERT-FR
+    url: https://cert.cyber.gouv.fr/alerte/feed/
+    format: rss
+    fixture: certfr_alertes.xml
+    country: France
+    location: "ANSSI, 51 boulevard de La Tour-Maubourg, 75007 Paris"
+    lat: 48.8566
+    lon: 2.3104
+    default_theme: null
+    require_match: true
+    base_priority: P1
+
+  - id: certfr-avis
+    name: CERT-FR – Avis
+    org: ANSSI / CERT-FR
+    url: https://cert.cyber.gouv.fr/avis/feed/
+    format: rss
+    fixture: certfr_avis.xml
+    country: France
+    location: "ANSSI, 51 boulevard de La Tour-Maubourg, 75007 Paris"
+    lat: 48.8566
+    lon: 2.3104
+    default_theme: null
+    require_match: true
+    base_priority: P2
+
+  - id: certfr-durcissement
+    name: CERT-FR – Durcissement et recommandations
+    org: ANSSI / CERT-FR
+    url: https://cert.cyber.gouv.fr/dur/feed/
+    format: rss
+    fixture: null
+    country: France
+    location: "ANSSI, 51 boulevard de La Tour-Maubourg, 75007 Paris"
+    lat: 48.8566
+    lon: 2.3104
+    default_theme: null
+    require_match: true
+    base_priority: P3
+
+  - id: cnil
+    name: CNIL – Actualités
+    org: CNIL
+    url: https://www.cnil.fr/fr/rss.xml
+    format: rss
+    fixture: cnil.xml
+    country: France
+    location: "CNIL, 3 place de Fontenoy, 75007 Paris"
+    lat: 48.8497
+    lon: 2.3036
+    default_theme: null
+    require_match: true
+    base_priority: P3
+
+  - id: docker
+    name: Docker Security Announcements
+    org: Docker, Inc.
+    url: https://docs.docker.com/security/security-announcements/index.xml
+    format: rss
+    fixture: docker.xml
+    country: États-Unis
+    location: "Docker, Inc., Palo Alto (Californie)"
+    lat: 37.4157
+    lon: -122.1318
+    default_theme: Docker
+    require_match: false
+    base_priority: P3
+
+  - id: kubernetes
+    name: Kubernetes Official CVE Feed
+    org: Kubernetes Security Response Committee (CNCF)
+    url: https://kubernetes.io/docs/reference/issues-security/official-cve-feed/index.json
+    format: jsonfeed
+    fixture: kubernetes.json
+    country: International (États-Unis)
+    location: "Linux Foundation / CNCF, San Francisco (Californie)"
+    lat: 37.7897
+    lon: -122.4010
+    default_theme: Kubernetes
+    require_match: false
+    base_priority: P3
+
+  - id: cccs
+    name: Centre canadien pour la cybersécurité – Alertes et avis
+    org: Centre canadien pour la cybersécurité (CST)
+    url: https://www.cyber.gc.ca/api/cccs/rss/v1/get?feed=alerts_advisories&lang=fr
+    format: rss
+    fixture: cccs.xml
+    country: Canada
+    location: "Édifice Edward-Drake, 1929 chemin Ogilvie, Ottawa (Ontario)"
+    lat: 45.4338
+    lon: -75.6110
+    default_theme: null
+    require_match: true
+    base_priority: P3
