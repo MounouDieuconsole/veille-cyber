@@ -1,39 +1,39 @@
 {
- "last_sync": "2026-12-08T22:36:51Z",
- "mode": "demo",
- "total": 24,
- "new_this_run": 0,
- "updated_this_run": 0,
+ "last_sync": "2026-12-10T15:19:41Z",
+ "mode": "live",
+ "total": 69,
+ "new_this_run": 138,
+ "updated_this_run": 1,
  "sources": [
   {
    "id": "certfr-alertes",
    "name": "CERT-FR – Alertes",
    "ok": true,
-   "entries": 3,
-   "kept": 2,
+   "entries": 40,
+   "kept": 1,
    "error": null
   },
   {
    "id": "certfr-avis",
    "name": "CERT-FR – Avis",
    "ok": true,
-   "entries": 7,
-   "kept": 5,
+   "entries": 40,
+   "kept": 2,
    "error": null
   },
   {
    "id": "certfr-durcissement",
    "name": "CERT-FR – Durcissement et recommandations",
    "ok": true,
-   "entries": 0,
-   "kept": 0,
+   "entries": 6,
+   "kept": 2,
    "error": null
   },
   {
    "id": "cnil",
    "name": "CNIL – Actualités",
    "ok": true,
-   "entries": 6,
+   "entries": 10,
    "kept": 5,
    "error": null
   },
@@ -41,24 +41,24 @@
    "id": "docker",
    "name": "Docker Security Announcements",
    "ok": true,
-   "entries": 3,
-   "kept": 3,
+   "entries": 25,
+   "kept": 25,
    "error": null
   },
   {
    "id": "kubernetes",
    "name": "Kubernetes Official CVE Feed",
    "ok": true,
-   "entries": 7,
-   "kept": 7,
+   "entries": 97,
+   "kept": 97,
    "error": null
   },
   {
    "id": "cccs",
    "name": "Centre canadien pour la cybersécurité – Alertes et avis",
    "ok": true,
-   "entries": 3,
-   "kept": 2,
+   "entries": 50,
+   "kept": 7,
    "error": null
   }
  ]
