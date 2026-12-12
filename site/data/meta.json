@@ -1,9 +1,9 @@
 {
- "last_sync": "2026-12-11T22:04:10Z",
+ "last_sync": "2026-12-12T20:51:07Z",
  "mode": "live",
  "total": 71,
- "new_this_run": 71,
- "updated_this_run": 2,
+ "new_this_run": 69,
+ "updated_this_run": 1,
  "sources": [
   {
    "id": "certfr-alertes",
