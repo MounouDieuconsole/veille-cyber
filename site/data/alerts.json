@@ -1,5 +1,39 @@
 [
  {
+  "uid": "c3968260713b448a",
+  "titre": "Bulletin de sécurité Red Hat (AV26-1264)",
+  "date_publication": "2026-12-14T13:29:42Z",
+  "date_maj": null,
+  "date_collecte": "2026-12-14T22:52:03Z",
+  "date_estimee": false,
+  "theme": "Kubernetes",
+  "tags": [
+   "openshift"
+  ],
+  "source_id": "cccs",
+  "source": "Centre canadien pour la cybersécurité – Alertes et avis",
+  "organisme": "Centre canadien pour la cybersécurité (CST)",
+  "pays": "Canada",
+  "lieu": "Édifice Edward-Drake, 1929 chemin Ogilvie, Ottawa (Ontario)",
+  "lat": 45.4338,
+  "lon": -75.611,
+  "url": "https://cyber.gc.ca/fr/alertes-avis/bulletin-securite-red-hat-av26-1264",
+  "resume": "Numéro de série : AV26-1264 Date : 14 décembre 2026 En date du 12 décembre 2026, Red Hat est touché par des vulnérabilités dans les produits suivants : OpenShift Virtualization 4 and 5 Toutes les versions Red Hat Openshift Data Foundation 4 and 5 Toutes les versions Le Centre pour la cybersécurité encourage les utilisateurs et les administrateurs à consulter les liens fournis et à installer les mises à jour nécessaires, dès qu'elles sont disponibles. CVE-2026-123146 - Red Hat Customer Portal (en anglais seulement) CVE-2026-86329 - Red Hat Customer Portal (en anglais seulement) Red Hat Security Advisories (en anglais seulement)",
+  "resume_auto": false,
+  "priorite": "P2",
+  "cves": [
+   "CVE-2026-123146",
+   "CVE-2026-86329"
+  ],
+  "cvss": null,
+  "statut": "À vérifier",
+  "analyse_auto": true,
+  "analyse_risque": "Compromission possible du cluster : accès à l'API, aux secrets ou aux charges de travail via le composant concerné.",
+  "impact": "Modéré : impact limité au périmètre concerné, à corriger dans le cycle de maintenance planifié.",
+  "action": "Planifier la correction dans le prochain cycle de mise à jour et vérifier les versions déployées.",
+  "id": "K8S-2026-019"
+ },
+ {
   "uid": "00ae8070d0635707",
   "titre": "Algorithmes et décisions : comment savoir si les règles relatives aux décisions automatisées s’appliquent ?",
   "date_publication": "2026-12-11T12:00:00Z",
