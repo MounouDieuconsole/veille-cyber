@@ -1,9 +1,9 @@
 {
- "last_sync": "2026-12-16T01:19:25Z",
+ "last_sync": "2026-12-16T16:03:33Z",
  "mode": "live",
- "total": 73,
- "new_this_run": 70,
- "updated_this_run": 1,
+ "total": 76,
+ "new_this_run": 72,
+ "updated_this_run": 2,
  "sources": [
   {
    "id": "certfr-alertes",
@@ -34,7 +34,7 @@
    "name": "CNIL – Actualités",
    "ok": true,
    "entries": 10,
-   "kept": 3,
+   "kept": 4,
    "error": null
   },
   {
@@ -58,7 +58,7 @@
    "name": "Centre canadien pour la cybersécurité – Alertes et avis",
    "ok": true,
    "entries": 50,
-   "kept": 9,
+   "kept": 11,
    "error": null
   }
  ]
