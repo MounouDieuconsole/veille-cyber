@@ -1,5 +1,36 @@
 [
  {
+  "uid": "8c35e835e53aa8f5",
+  "titre": "Bulletin de sécurité VMware (AV26-1203) – Mise à jour 1",
+  "date_publication": "2026-12-15T18:42:52Z",
+  "date_maj": null,
+  "date_collecte": "2026-12-16T01:19:25Z",
+  "date_estimee": false,
+  "theme": "RGPD/Cloud",
+  "tags": [
+   "cloud"
+  ],
+  "source_id": "cccs",
+  "source": "Centre canadien pour la cybersécurité – Alertes et avis",
+  "organisme": "Centre canadien pour la cybersécurité (CST)",
+  "pays": "Canada",
+  "lieu": "Édifice Edward-Drake, 1929 chemin Ogilvie, Ottawa (Ontario)",
+  "lat": 45.4338,
+  "lon": -75.611,
+  "url": "https://cyber.gc.ca/fr/alertes-avis/bulletin-securite-vmware-av26-1203",
+  "resume": "Numéro de série : AV26-1203 Date : 24 novembre 2026 Mise à jour : 15 décembre 2026 En date du 24 novembre 2026, VMware est touché par des vulnérabilités dans les produits suivants : VMware Cloud Foundation / VMware vSphere Foundation - vCenter 9.1.x.x Versions antérieures à 9.1.2 9.0.x.x Versions antérieures à 9.0.2.0300 VMware vCenter 8.0 versions Versions antérieures à 8.0 U3m Version 7.0 VMware Cloud Foundation vCenter 5.x versions Versions antérieures à 5.2.5 VMware Telco Cloud Platform vCenter Versions 3.0, 4.x, 5.0.x, 5.1.x and 5.2 VMware Telco Cloud Infrastructure vCenter Version 3.0 Mise à jour 1 Le Cybersecurity and Infrastructure Security Agency (CISA) a ajouté la vulnérabilité…",
+  "resume_auto": false,
+  "priorite": "P2",
+  "cves": [],
+  "cvss": null,
+  "statut": "À vérifier",
+  "analyse_auto": true,
+  "analyse_risque": "Atteinte à la confidentialité des données personnelles ou à la disponibilité des services cloud ; non-conformité réglementaire.",
+  "impact": "Modéré : impact limité au périmètre concerné, à corriger dans le cycle de maintenance planifié.",
+  "action": "Planifier la correction dans le prochain cycle de mise à jour et vérifier les versions déployées.",
+  "id": "RGPD-2026-012"
+ },
+ {
   "uid": "c3968260713b448a",
   "titre": "Bulletin de sécurité Red Hat (AV26-1264)",
   "date_publication": "2026-12-14T13:29:42Z",
