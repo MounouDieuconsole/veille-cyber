@@ -1,8 +1,8 @@
 {
- "last_sync": "2026-12-16T16:03:33Z",
+ "last_sync": "2026-12-17T11:44:56Z",
  "mode": "live",
- "total": 76,
- "new_this_run": 72,
+ "total": 78,
+ "new_this_run": 71,
  "updated_this_run": 2,
  "sources": [
   {
@@ -49,8 +49,8 @@
    "id": "kubernetes",
    "name": "Kubernetes Official CVE Feed",
    "ok": true,
-   "entries": 97,
-   "kept": 97,
+   "entries": 98,
+   "kept": 98,
    "error": null
   },
   {

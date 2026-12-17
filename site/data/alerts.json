@@ -1,5 +1,40 @@
 [
  {
+  "uid": "95c0a5fb5aedd74e",
+  "titre": "CVE-2026-153332 – @kubernetes/client-node legacy gcp and azure auth providers bypass ExecCredentialPluginPolicy",
+  "date_publication": "2026-12-16T21:38:38Z",
+  "date_maj": null,
+  "date_collecte": "2026-12-17T11:44:56Z",
+  "date_estimee": false,
+  "theme": "Kubernetes",
+  "tags": [
+   "kubernetes",
+   "azure",
+   "gcp"
+  ],
+  "source_id": "kubernetes",
+  "source": "Kubernetes Official CVE Feed",
+  "organisme": "Kubernetes Security Response Committee (CNCF)",
+  "pays": "International (États-Unis)",
+  "lieu": "Linux Foundation / CNCF, San Francisco (Californie)",
+  "lat": 37.7897,
+  "lon": -122.401,
+  "url": "https://github.com/kubernetes/kubernetes/issues/145015",
+  "resume": "A security issue was discovered in `@kubernetes/client-node` **2.0.2** where the legacy `gcp` and `azure` kubeconfig auth providers bypass the opt-in `ExecCredentialPluginPolicy` (`DenyAll` or `Allowlist`). Kubeconfigs are normally trusted executable input, and default configurations (`AllowAll`) are unaffected. This issue has been rated **Medium** ([CVSS:3.1/AV:L/AC:H/PR:L/UI:R/S:U/C:H/I:H/A:H](https://www.first.org/cvss/calculator/3.1#CVSS:3.1/AV:L/AC:H/PR:L/UI:R/S:U/C:H/I:H/A:H), 6.7), assuming a low-privileged user permitted to supply a local kubeconfig to an application using a restrictive policy, and assigned **CVE-2026-153332**. ### Am I vulnerable? Kubernetes clusters and…",
+  "resume_auto": false,
+  "priorite": "P2",
+  "cves": [
+   "CVE-2026-153332"
+  ],
+  "cvss": null,
+  "statut": "À vérifier",
+  "analyse_auto": true,
+  "analyse_risque": "Compromission possible du cluster : accès à l'API, aux secrets ou aux charges de travail via le composant concerné.",
+  "impact": "Modéré : impact limité au périmètre concerné, à corriger dans le cycle de maintenance planifié.",
+  "action": "Planifier la correction dans le prochain cycle de mise à jour et vérifier les versions déployées.",
+  "id": "K8S-2026-021"
+ },
+ {
   "uid": "a71af15c97a5e15a",
   "titre": "Bulletin de sécurité Oracle Corporation (AV26-1270)",
   "date_publication": "2026-12-16T15:00:59Z",
@@ -93,6 +128,37 @@
   "impact": "Faible : information de contexte ou recommandation, à intégrer à la politique de sécurité.",
   "action": "Lire la publication, l'archiver et mettre à jour la documentation ou la politique interne si nécessaire.",
   "id": "RGPD-2026-013"
+ },
+ {
+  "uid": "69e49f4fe49e0919",
+  "titre": "Compromission de l'environnement de développement Redis (16 décembre 2026)",
+  "date_publication": "2026-12-16T00:00:00Z",
+  "date_maj": null,
+  "date_collecte": "2026-12-17T11:44:56Z",
+  "date_estimee": false,
+  "theme": "RGPD/Cloud",
+  "tags": [
+   "cloud"
+  ],
+  "source_id": "certfr-avis",
+  "source": "CERT-FR – Avis",
+  "organisme": "ANSSI / CERT-FR",
+  "pays": "France",
+  "lieu": "ANSSI, 51 boulevard de La Tour-Maubourg, 75007 Paris",
+  "lat": 48.8566,
+  "lon": 2.3104,
+  "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1740/",
+  "resume": "Le 14 décembre 2026, un attaquant a compromis les comptes de deux développeurs Redis et a poussé des flux de travaux malveillants dans plusieurs dépôts de l'éditeur, dont RediSearch, RedisJSON, RedisTimeSeries et le fournisseur Redis Cloud Terraform. Aikido a publié un billet de blogue (cf....",
+  "resume_auto": false,
+  "priorite": "P2",
+  "cves": [],
+  "cvss": null,
+  "statut": "À vérifier",
+  "analyse_auto": true,
+  "analyse_risque": "Atteinte à la confidentialité des données personnelles ou à la disponibilité des services cloud ; non-conformité réglementaire.",
+  "impact": "Modéré : impact limité au périmètre concerné, à corriger dans le cycle de maintenance planifié.",
+  "action": "Planifier la correction dans le prochain cycle de mise à jour et vérifier les versions déployées.",
+  "id": "RGPD-2026-015"
  },
  {
   "uid": "8c35e835e53aa8f5",
@@ -1042,7 +1108,7 @@
  },
  {
   "uid": "5cf5c057a0680249",
-  "titre": "Bulletin de sécurité Fortinet (AV26-1256) – Mise à jour",
+  "titre": "Bulletin de sécurité Fortinet (AV26-1256) – Mise à jour 2",
   "date_publication": "2026-12-10T14:58:41Z",
   "date_maj": null,
   "date_collecte": "2026-12-10T15:19:41Z",
@@ -1059,7 +1125,7 @@
   "lat": 45.4338,
   "lon": -75.611,
   "url": "https://cyber.gc.ca/fr/alertes-avis/bulletin-securite-fortinet-av26-1256",
-  "resume": "Numéro de série : AV26-1256 Date : 10 décembre 2026 En date du 9 décembre 2026, Fortinet est touché par des vulnérabilités dans les produits suivants : FortiAnalyzer Version 7.2.0 Version 8.0.0 Versions antérieures jusqu'à la version 7.2.12 Versions antérieures jusqu'à la version 7.4.11 Versions antérieures jusqu'à la version 7.6.7 Versions antérieures jusqu'à la version 8.0.3 FortiAnalyzer Cloud Version 7.6.8 Version 8.0.1 Versions antérieures jusqu'à la version 7.2.12 Versions antérieures jusqu'à la version 7.4.11 Versions antérieures jusqu'à la version 7.6.8 Versions antérieures jusqu'à la version 8.0.2 FortiAuthenticator Versions antérieures jusqu'à la version 8.0.4 Versions…",
+  "resume": "Numéro de série : AV26-1256 Date : 10 décembre 2026 Mise à jour : 16 décembre, 2026 En date du 9 décembre 2026, Fortinet est touché par des vulnérabilités dans les produits suivants : FortiAnalyzer Version 7.2.0 Version 8.0.0 Versions antérieures jusqu'à la version 7.2.12 Versions antérieures jusqu'à la version 7.4.11 Versions antérieures jusqu'à la version 7.6.7 Versions antérieures jusqu'à la version 8.0.3 FortiAnalyzer Cloud Version 7.6.8 Version 8.0.1 Versions antérieures jusqu'à la version 7.2.12 Versions antérieures jusqu'à la version 7.4.11 Versions antérieures jusqu'à la version 7.6.8 Versions antérieures jusqu'à la version 8.0.2 FortiAuthenticator Versions antérieures jusqu'à la…",
   "resume_auto": false,
   "priorite": "P2",
   "cves": [],
