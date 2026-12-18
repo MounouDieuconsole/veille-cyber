@@ -1,7 +1,7 @@
 {
- "last_sync": "2026-12-17T11:44:56Z",
+ "last_sync": "2026-12-18T11:26:17Z",
  "mode": "live",
- "total": 78,
+ "total": 80,
  "new_this_run": 71,
  "updated_this_run": 2,
  "sources": [
@@ -18,7 +18,7 @@
    "name": "CERT-FR – Avis",
    "ok": true,
    "entries": 40,
-   "kept": 1,
+   "kept": 2,
    "error": null
   },
   {
@@ -58,7 +58,7 @@
    "name": "Centre canadien pour la cybersécurité – Alertes et avis",
    "ok": true,
    "entries": 50,
-   "kept": 11,
+   "kept": 9,
    "error": null
   }
  ]
