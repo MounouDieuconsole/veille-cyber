@@ -1,16 +1,16 @@
 {
- "last_sync": "2026-12-18T11:26:17Z",
+ "last_sync": "2026-12-19T10:50:36Z",
  "mode": "live",
- "total": 80,
- "new_this_run": 71,
- "updated_this_run": 2,
+ "total": 82,
+ "new_this_run": 70,
+ "updated_this_run": 1,
  "sources": [
   {
    "id": "certfr-alertes",
    "name": "CERT-FR – Alertes",
    "ok": true,
    "entries": 40,
-   "kept": 1,
+   "kept": 0,
    "error": null
   },
   {
@@ -34,7 +34,7 @@
    "name": "CNIL – Actualités",
    "ok": true,
    "entries": 10,
-   "kept": 4,
+   "kept": 5,
    "error": null
   },
   {
