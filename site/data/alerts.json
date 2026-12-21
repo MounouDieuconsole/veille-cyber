@@ -1,5 +1,37 @@
 [
  {
+  "uid": "f7e4f9e03e2cc2e6",
+  "titre": "Approbation de la certification européenne « Sous-traitant RGPD », le futur label de confiance fondé sur un référentiel commun",
+  "date_publication": "2026-12-21T12:00:00Z",
+  "date_maj": null,
+  "date_collecte": "2026-12-21T13:08:08Z",
+  "date_estimee": false,
+  "theme": "RGPD/Cloud",
+  "tags": [
+   "rgpd",
+   "sous-traitant"
+  ],
+  "source_id": "cnil",
+  "source": "CNIL – Actualités",
+  "organisme": "CNIL",
+  "pays": "France",
+  "lieu": "CNIL, 3 place de Fontenoy, 75007 Paris",
+  "lat": 48.8497,
+  "lon": 2.3036,
+  "url": "https://www.cnil.fr/fr/approbation-certification-sous-traitant-rgpd",
+  "resume": "Le Comité européen de la protection des données (CEPD) vient d’approuver une certification destinée aux sous-traitants établis en Europe. Cette certification, initiée par la CNIL, a vocation à devenir une marque de confiance européenne, gage de conformité au RGPD.",
+  "resume_auto": false,
+  "priorite": "P3",
+  "cves": [],
+  "cvss": null,
+  "statut": "À vérifier",
+  "analyse_auto": true,
+  "analyse_risque": "Atteinte à la confidentialité des données personnelles ou à la disponibilité des services cloud ; non-conformité réglementaire.",
+  "impact": "Faible : information de contexte ou recommandation, à intégrer à la politique de sécurité.",
+  "action": "Lire la publication, l'archiver et mettre à jour la documentation ou la politique interne si nécessaire.",
+  "id": "RGPD-2026-020"
+ },
+ {
   "uid": "d6290b943cd5039c",
   "titre": "CVE-2026-153061 – cluster-api-provider-azure: AzureClusterIdentity userAssignedIdentityCredentialsPath allows authenticating as another managed identity",
   "date_publication": "2026-12-19T00:01:10Z",
