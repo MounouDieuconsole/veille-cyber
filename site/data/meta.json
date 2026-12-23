@@ -1,9 +1,9 @@
 {
- "last_sync": "2026-12-22T12:46:28Z",
+ "last_sync": "2026-12-23T12:25:37Z",
  "mode": "live",
- "total": 88,
+ "total": 89,
  "new_this_run": 69,
- "updated_this_run": 2,
+ "updated_this_run": 1,
  "sources": [
   {
    "id": "certfr-alertes",
@@ -18,7 +18,7 @@
    "name": "CERT-FR – Avis",
    "ok": true,
    "entries": 40,
-   "kept": 2,
+   "kept": 3,
    "error": null
   },
   {

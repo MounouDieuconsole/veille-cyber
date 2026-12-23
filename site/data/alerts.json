@@ -1,5 +1,36 @@
 [
  {
+  "uid": "6c2b95a2262ca0b3",
+  "titre": "Vulnérabilité dans PingIdentity PingAM (22 décembre 2026)",
+  "date_publication": "2026-12-22T00:00:00Z",
+  "date_maj": null,
+  "date_collecte": "2026-12-23T12:25:37Z",
+  "date_estimee": false,
+  "theme": "IAM",
+  "tags": [
+   "identity"
+  ],
+  "source_id": "certfr-avis",
+  "source": "CERT-FR – Avis",
+  "organisme": "ANSSI / CERT-FR",
+  "pays": "France",
+  "lieu": "ANSSI, 51 boulevard de La Tour-Maubourg, 75007 Paris",
+  "lat": 48.8566,
+  "lon": 2.3104,
+  "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1747/",
+  "resume": "Une vulnérabilité a été découverte dans PingIdentity PingAM. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité.",
+  "resume_auto": false,
+  "priorite": "P2",
+  "cves": [],
+  "cvss": null,
+  "statut": "À vérifier",
+  "analyse_auto": true,
+  "analyse_risque": "Usurpation d'identité ou élévation de privilèges : contournement d'authentification, comptes ou jetons exposés.",
+  "impact": "Modéré : impact limité au périmètre concerné, à corriger dans le cycle de maintenance planifié.",
+  "action": "Planifier la correction dans le prochain cycle de mise à jour et vérifier les versions déployées.",
+  "id": "IAM-2026-005"
+ },
+ {
   "uid": "2065b6ea62ae35fd",
   "titre": "Bulletin de sécurité Red Hat (AV26-1291)",
   "date_publication": "2026-12-21T14:46:21Z",
