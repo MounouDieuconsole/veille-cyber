@@ -1,8 +1,8 @@
 {
- "last_sync": "2026-12-23T12:25:37Z",
+ "last_sync": "2026-12-24T12:34:15Z",
  "mode": "live",
  "total": 89,
- "new_this_run": 69,
+ "new_this_run": 68,
  "updated_this_run": 1,
  "sources": [
   {
@@ -58,7 +58,7 @@
    "name": "Centre canadien pour la cybersécurité – Alertes et avis",
    "ok": true,
    "entries": 50,
-   "kept": 9,
+   "kept": 8,
    "error": null
   }
  ]
