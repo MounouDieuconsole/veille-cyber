@@ -1,5 +1,36 @@
 [
  {
+  "uid": "2d328598681b42a8",
+  "titre": "Bulletin de sécurité Tanium (AV26-1302)",
+  "date_publication": "2026-12-24T15:30:21Z",
+  "date_maj": null,
+  "date_collecte": "2026-12-25T12:20:20Z",
+  "date_estimee": false,
+  "theme": "RGPD/Cloud",
+  "tags": [
+   "cloud"
+  ],
+  "source_id": "cccs",
+  "source": "Centre canadien pour la cybersécurité – Alertes et avis",
+  "organisme": "Centre canadien pour la cybersécurité (CST)",
+  "pays": "Canada",
+  "lieu": "Édifice Edward-Drake, 1929 chemin Ogilvie, Ottawa (Ontario)",
+  "lat": 45.4338,
+  "lon": -75.611,
+  "url": "https://cyber.gc.ca/fr/alertes-avis/bulletin-securite-tanium-av26-1302",
+  "resume": "Numéro de série : AV26-1302 Date : 24 décembre 2026 En date du 21 décembre 2026, Tanium est touché par des vulnérabilités dans les produits suivants : Cloud Workloads Versions antérieures à la version 1.0.791 Endpoint Configuration Toolset Solution Versions antérieures à la version 1.59.57 Versions antérieures à la version 1.71.25 Versions antérieures à la version 1.71.35 Versions antérieures à la version 1.83.17 Enforce Versions antérieures à la version 2.10.812 Versions antérieures à la version 3.0.414 Versions antérieures à la version 3.1.404 Patch Versions antérieures à la version 3.34.638 Reveal Versions antérieures à la version 2.5.179 Versions antérieures à la version 2.6.152 Tanium…",
+  "resume_auto": false,
+  "priorite": "P2",
+  "cves": [],
+  "cvss": null,
+  "statut": "À vérifier",
+  "analyse_auto": true,
+  "analyse_risque": "Atteinte à la confidentialité des données personnelles ou à la disponibilité des services cloud ; non-conformité réglementaire.",
+  "impact": "Modéré : impact limité au périmètre concerné, à corriger dans le cycle de maintenance planifié.",
+  "action": "Planifier la correction dans le prochain cycle de mise à jour et vérifier les versions déployées.",
+  "id": "RGPD-2026-022"
+ },
+ {
   "uid": "6c2b95a2262ca0b3",
   "titre": "Vulnérabilité dans PingIdentity PingAM (22 décembre 2026)",
   "date_publication": "2026-12-22T00:00:00Z",
