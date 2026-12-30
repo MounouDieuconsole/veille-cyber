@@ -1,5 +1,36 @@
 [
  {
+  "uid": "3957459454e6f7e7",
+  "titre": "Bulletin de sécurité IBM (AV26-1304)",
+  "date_publication": "2026-12-29T15:53:37Z",
+  "date_maj": null,
+  "date_collecte": "2026-12-30T12:55:17Z",
+  "date_estimee": false,
+  "theme": "RGPD/Cloud",
+  "tags": [
+   "cloud"
+  ],
+  "source_id": "cccs",
+  "source": "Centre canadien pour la cybersécurité – Alertes et avis",
+  "organisme": "Centre canadien pour la cybersécurité (CST)",
+  "pays": "Canada",
+  "lieu": "Édifice Edward-Drake, 1929 chemin Ogilvie, Ottawa (Ontario)",
+  "lat": 45.4338,
+  "lon": -75.611,
+  "url": "https://cyber.gc.ca/fr/alertes-avis/bulletin-securite-ibm-av26-1304",
+  "resume": "Numéro de série : AV26-1304 Date : 29 décembre 2026 En date du 23 décembre 2026, IBM est touché par des vulnérabilités dans le produit suivant : IBM Cloud Pak for Data System (CPDS) Versions antérieures jusqu'à la version 2.0.2.1-IF4 Le Centre pour la cybersécurité encourage les utilisateurs et les administrateurs à consulter les liens fournis et à installer les mises à jour nécessaires. Vulnerabilities exists in IBM Cloud Pak for Data System (Yosemite 2.0) (en anglais seulement) IBM Product Security Incident Response (en anglais seulement)",
+  "resume_auto": false,
+  "priorite": "P2",
+  "cves": [],
+  "cvss": null,
+  "statut": "À vérifier",
+  "analyse_auto": true,
+  "analyse_risque": "Atteinte à la confidentialité des données personnelles ou à la disponibilité des services cloud ; non-conformité réglementaire.",
+  "impact": "Modéré : impact limité au périmètre concerné, à corriger dans le cycle de maintenance planifié.",
+  "action": "Planifier la correction dans le prochain cycle de mise à jour et vérifier les versions déployées.",
+  "id": "RGPD-2026-023"
+ },
+ {
   "uid": "2d328598681b42a8",
   "titre": "Bulletin de sécurité Tanium (AV26-1302)",
   "date_publication": "2026-12-24T15:30:21Z",
