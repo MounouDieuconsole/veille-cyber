@@ -1,9 +1,9 @@
 {
- "last_sync": "2026-12-30T12:55:17Z",
+ "last_sync": "2026-12-31T13:13:33Z",
  "mode": "live",
- "total": 91,
+ "total": 92,
  "new_this_run": 69,
- "updated_this_run": 1,
+ "updated_this_run": 2,
  "sources": [
   {
    "id": "certfr-alertes",
@@ -58,7 +58,7 @@
    "name": "Centre canadien pour la cybersécurité – Alertes et avis",
    "ok": true,
    "entries": 50,
-   "kept": 9,
+   "kept": 10,
    "error": null
   }
  ]
